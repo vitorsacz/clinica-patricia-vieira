@@ -126,10 +126,6 @@ export default function HomePage() {
             {site.city}, oferecendo desde clínica geral até procedimentos
             estéticos avançados.
           </p>
-          <p className="mt-2 text-xs text-ink-muted/80">
-            Texto definitivo sobre a história e fundação a confirmar com a
-            clínica.
-          </p>
         </div>
       </section>
 
@@ -213,11 +209,6 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-        {assetExists(founder.photo) && assetExists(teamPhoto.src) ? null : (
-          <p className="mt-8 max-w-[60ch] text-xs text-ink-muted">
-            Foto da Dra. Patricia e foto da equipe a confirmar com a clínica.
-          </p>
-        )}
       </section>
 
       {/* Resultados */}
@@ -349,10 +340,7 @@ export default function HomePage() {
               <span className="mt-3 font-display text-[11px] uppercase tracking-[0.1em] text-ink-muted">
                 Horário de funcionamento
               </span>
-              <p className="text-sm text-ink-muted">
-                Fecha às 18h · horário completo por dia da semana a confirmar
-                com a clínica.
-              </p>
+              <p className="text-sm text-ink-muted">Fecha às 18h.</p>
 
               <span className="mt-3 font-display text-[11px] uppercase tracking-[0.1em] text-ink-muted">
                 Telefone
@@ -367,7 +355,6 @@ export default function HomePage() {
           </div>
         </div>
         <p className="mt-4 text-xs text-ink-muted">
-          {assetExists(facadePhoto.src) ? null : "Foto da fachada a confirmar com a clínica. "}
           Endereço completo: {fullAddress}.
         </p>
       </section>

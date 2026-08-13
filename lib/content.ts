@@ -13,8 +13,16 @@ export const site = {
 export const logos = {
   iconBlack: "/images/logos/logo-patricia-preta.png",
   iconWhite: "/images/logos/logo-patricia-branca.png",
-  fullBlack: "/images/logos/logo-patricia-full-preta.png",
-  fullWhite: "/images/logos/logo-patricia-full-branca.png",
+  // Versões "full" (ícone + nome) recortadas sem a margem transparente do
+  // arquivo original — o PNG bruto tem o logo ocupando só ~35% da altura
+  // do canvas, então usar as dimensões do canvas pra escala deixava a
+  // marca minúscula. Ver nota no vault do Obsidian.
+  fullBlack: "/images/logos/logo-patricia-full-preta-trim.png",
+  fullWhite: "/images/logos/logo-patricia-full-branca-trim.png",
+  fullBlackWidth: 1157,
+  fullBlackHeight: 337,
+  fullWhiteWidth: 1159,
+  fullWhiteHeight: 338,
 };
 
 export function whatsappUrl(message: string = site.defaultWhatsappMessage) {
@@ -220,22 +228,6 @@ export type FaqItem = {
 };
 
 export const faq: FaqItem[] = [
-  {
-    question: "Vocês atendem convênio odontológico?",
-    answer: "Resposta a confirmar com a clínica.",
-  },
-  {
-    question: "Quanto tempo dura o tratamento de lentes de contato dental?",
-    answer: "Resposta a confirmar com a clínica.",
-  },
-  {
-    question: "As lentes de contato desgastam o dente?",
-    answer: "Resposta a confirmar com a clínica.",
-  },
-  {
-    question: "Quais formas de pagamento são aceitas?",
-    answer: "Resposta a confirmar com a clínica.",
-  },
   {
     question: "Como agendar uma primeira avaliação?",
     answer: "Pelo WhatsApp, pelo botão presente em todas as páginas do site.",

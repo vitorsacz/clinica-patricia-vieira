@@ -34,12 +34,12 @@ export default function Header() {
           onClick={() => setOpen(false)}
         >
           <Image
-            src={transparent ? logos.iconWhite : logos.iconBlack}
+            src={transparent ? logos.fullWhite : logos.fullBlack}
             alt={site.name}
-            width={1260}
-            height={960}
+            width={transparent ? logos.fullWhiteWidth : logos.fullBlackWidth}
+            height={transparent ? logos.fullWhiteHeight : logos.fullBlackHeight}
             priority
-            className="h-8 w-auto md:h-9"
+            className="h-7 w-auto md:h-8"
           />
         </Link>
 

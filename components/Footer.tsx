@@ -9,15 +9,12 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-3">
           <div className="flex flex-col gap-3">
             <Image
-              src={logos.iconBlack}
+              src={logos.fullBlack}
               alt={site.name}
-              width={1260}
-              height={960}
-              className="h-9 w-auto"
+              width={logos.fullBlackWidth}
+              height={logos.fullBlackHeight}
+              className="h-9 w-auto self-start"
             />
-            <p className="font-display text-sm uppercase tracking-[0.02em]">
-              {site.name}
-            </p>
             <p className="max-w-[32ch] text-sm text-ink-muted">
               {site.tagline}. Odontologia Estética e cuidado completo em{" "}
               {site.city}.
